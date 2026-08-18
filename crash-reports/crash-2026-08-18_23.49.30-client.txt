@@ -1,0 +1,239 @@
+---- Minecraft Crash Report ----
+// Crash report modified by FermiumASM.
+// FermiumASM deobfuscated this stacktrace using MCP's stable-39 mappings.
+// You're mean.
+
+Time: 2026-08-18 23:49:30 YEKT
+Description: Initializing game
+
+java.lang.NoClassDefFoundError: net/minecraft/client/renderer/RenderItem
+    at net.minecraftforge.client.ForgeHooksClient.shouldUseVanillaReloadableListener(ForgeHooksClient.java:949)
+    at net.minecraft.client.resources.SimpleReloadableResourceManager.notifyReloadListeners(SimpleReloadableResourceManager.java:131)
+    at net.minecraft.client.resources.SimpleReloadableResourceManager.reloadResources(SimpleReloadableResourceManager.java:112)
+    at net.minecraft.client.Minecraft.refreshResources(Minecraft.java:808)
+    at net.minecraftforge.fml.client.FMLClientHandler.beginMinecraftLoading(FMLClientHandler.java:247)
+    at net.minecraft.client.Minecraft.init(Minecraft.java:467)
+    at net.minecraft.client.Minecraft.run(Minecraft.java:3601)
+    at net.minecraft.client.main.Main.main(SourceFile:123)
+    at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+    at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+    at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+    at java.lang.reflect.Method.invoke(Method.java:498)
+    at net.minecraft.launchwrapper.Launch.launch(Launch.java:135)
+    at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
+Caused by: java.lang.ClassNotFoundException: net.minecraft.client.renderer.RenderItem
+    at net.minecraft.launchwrapper.LaunchClassLoader.findClass(LaunchClassLoader.java:191)
+    at java.lang.ClassLoader.loadClass(ClassLoader.java:424)
+    at java.lang.ClassLoader.loadClass(ClassLoader.java:357)
+    ... 14 more
+Caused by: org.spongepowered.asm.mixin.transformer.throwables.MixinTransformerError: An unexpected critical error was encountered
+    at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:375)
+    at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClass(MixinTransformer.java:238)
+    at org.spongepowered.asm.mixin.transformer.MixinTransformer.transformClassBytes(MixinTransformer.java:203)
+    at org.spongepowered.asm.mixin.transformer.Proxy.transform(Proxy.java:70)
+    at net.minecraft.launchwrapper.LaunchClassLoader.runTransformers(LaunchClassLoader.java:279)
+    at net.minecraft.launchwrapper.LaunchClassLoader.findClass(LaunchClassLoader.java:176)
+    ... 16 more
+Caused by: org.spongepowered.asm.mixin.injection.throwables.InjectionError: Critical injection failure: Redirector renderQuadList(Lnet/minecraft/client/renderer/BufferBuilder;Lnet/minecraft/client/renderer/block/model/BakedQuad;I)V in fusion.mixins.json:RenderItemMixin from mod fusion failed injection check, (0/1) succeeded. Scanned 0 target(s). Using refmap fusion.mixins.refmap.json
+    at org.spongepowered.asm.mixin.injection.struct.InjectionInfo.postInject(InjectionInfo.java:531)
+    at org.spongepowered.asm.mixin.transformer.MixinTargetContext.applyInjections(MixinTargetContext.java:1513)
+    at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.applyInjections(MixinApplicatorStandard.java:840)
+    at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.lambda$runApplicatorPass$7(MixinApplicatorStandard.java:370)
+    at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.processMixins(MixinApplicatorStandard.java:389)
+    at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.runApplicatorPass(MixinApplicatorStandard.java:368)
+    at org.spongepowered.asm.mixin.transformer.MixinApplicatorStandard.apply(MixinApplicatorStandard.java:248)
+    at org.spongepowered.asm.mixin.transformer.TargetClassContext.apply(TargetClassContext.java:437)
+    at org.spongepowered.asm.mixin.transformer.TargetClassContext.applyMixins(TargetClassContext.java:418)
+    at org.spongepowered.asm.mixin.transformer.MixinProcessor.applyMixins(MixinProcessor.java:347)
+    ... 21 more
+
+Mixins in Stacktrace:
+    net/minecraft/client/renderer/RenderItem:
+        com.supermartijn642.fusion.mixin.RenderItemMixin (fusion.mixins.json) [fusion]
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+  Minecraft Version: 1.12.2
+  Operating System: Linux (amd64) version 7.0.0-28-generic
+  Java Version: 1.8.0_202, Oracle Corporation
+  Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+  Memory: 1197402696 bytes (1141 MB) / 2147483648 bytes (2048 MB) up to 8589934592 bytes (8192 MB)
+  JVM Flags: 7 total; -Xmx8192M -XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=32M
+  IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+  FML: MCP 9.42 FermiumASM 5.31 Powered by Forge 14.23.5.2859 Optifine OptiFine_1.12.2_HD_U_G5 96 mods loaded, 96 mods active
+       States: 'U' = Unloaded 'L' = Loaded 'C' = Constructed 'H' = Pre-initialized 'I' = Initialized 'J' = Post-initialized 'A' = Available 'D' = Disabled 'E' = Errored
+       
+       | State | ID                         | Version                 | Source                                           | Signature                                |
+       |:----- |:-------------------------- |:----------------------- |:------------------------------------------------ |:---------------------------------------- |
+       | L     | minecraft                  | 1.12.2                  | minecraft.jar                                    | None                                     |
+       | L     | mcp                        | 9.42                    | minecraft.jar                                    | None                                     |
+       | L     | mixinbooter                | 11.13                   | minecraft.jar                                    | None                                     |
+       | L     | FML                        | 8.0.99.99               | forge-1.12.2-14.23.5.2859.jar                    | e3c3d50c7c986df74c645c0ac54639741c90a557 |
+       | L     | forge                      | 14.23.5.2859            | forge-1.12.2-14.23.5.2859.jar                    | e3c3d50c7c986df74c645c0ac54639741c90a557 |
+       | L     | witchery                   | 1.12.2-0.5.2.4-forge    | WitcheryResurrected-1.12.2-0.5.2.4-forge-all.jar | None                                     |
+       | L     | xaerolib_core              | 1.12.2-1.0              | minecraft.jar                                    | None                                     |
+       | L     | xaerominimap_core          | 1.12.2-1.0              | minecraft.jar                                    | None                                     |
+       | L     | fermiumbooter              | 1.5.0                   | %60FermiumBooter-1.5.0.jar                       | None                                     |
+       | L     | damageindicatorsmod        | 1.0                     | [1.12.2]DamageIndicatorsMod-3.5.1.jar            | None                                     |
+       | L     | abyssalcraft               | 2.0.0-BETA-7            | AbyssalCraft-1.12.2-2.0.0-BETA-7.jar             | None                                     |
+       | L     | afraidofthedark            | 1.3.0                   | afraidofthedark-1.12.2-1.3.0.jar                 | None                                     |
+       | L     | akashictome                | 1.2-12                  | AkashicTome-1.2-12.jar                           | None                                     |
+       | L     | aoa3                       | 3.3.6                   | AoA3-3.3.6.jar                                   | None                                     |
+       | L     | appleskin                  | 1.0.14                  | AppleSkin-mc1.12-1.0.14.jar                      | None                                     |
+       | L     | astralsorcery              | 1.10.27                 | astralsorcery-1.12.2-1.10.27.jar                 | None                                     |
+       | L     | autoreglib                 | 1.3-32                  | AutoRegLib-1.3-32.jar                            | None                                     |
+       | L     | baubles                    | 1.5.2                   | Baubles-1.12-1.5.2.jar                           | None                                     |
+       | L     | betterhud                  | 1.4.4                   | betterhud-1.12.2-1.4.4.jar                       | None                                     |
+       | L     | bibliocraft                | 2.4.6                   | BiblioCraft[v2.4.6][MC1.12.2].jar                | None                                     |
+       | L     | biomesoplenty              | 7.0.1.2445              | BiomesOPlenty-1.12.2-7.0.1.2445-universal.jar    | None                                     |
+       | L     | bookshelf                  | 2.3.590                 | Bookshelf-1.12.2-2.3.590.jar                     | None                                     |
+       | L     | botania                    | r1.10-364               | Botania+r1.10-364.4.jar                          | None                                     |
+       | L     | botanicadds                | 12.2.6                  | BotanicAdditions-1.12.2-12.2.6.jar               | None                                     |
+       | L     | chisel                     | MC1.12.2-1.0.2.45       | Chisel-MC1.12.2-1.0.2.45.jar                     | None                                     |
+       | L     | cosmeticarmorreworked      | 1.12.2-v5a              | CosmeticArmorReworked-1.12.2-v5a.jar             | None                                     |
+       | L     | crimsonrevelations         | 0.8                     | crimsonrevelations-0.8.jar                       | None                                     |
+       | L     | cucumber                   | 1.1.3                   | Cucumber-1.12.2-1.1.3.jar                        | None                                     |
+       | L     | cyclopscore                | 1.6.7                   | CyclopsCore-1.12.2-1.6.7.jar                     | None                                     |
+       | L     | dimdoors                   | 3.2.2                   | Dimensional Doors-3.2.3.jar                      | None                                     |
+       | L     | ebwizardry                 | 4.3.19                  | ElectroblobsWizardry-4.3.19.jar                  | None                                     |
+       | L     | eplus                      | 5.0.179                 | EnchantingPlus-1.12.2-5.0.179.jar                | None                                     |
+       | L     | evilcraft                  | 0.10.78                 | EvilCraft-1.12.2-0.10.78.jar                     | None                                     |
+       | L     | evilcraftcompat            | 1.0.0                   | EvilCraft-1.12.2-0.10.78.jar                     | None                                     |
+       | L     | expequiv                   | 12.3.17                 | ExpandedEquivalence-1.12.2-12.3.17.jar           | None                                     |
+       | L     | extrabotany                | 60                      | ExtraBotany-r1.1-60-beta-hotfix.jar              | None                                     |
+       | L     | normalasm                  | 5.31                    | fermiumasm-5.31.jar                              | None                                     |
+       | L     | forbidden_arcanus          | 1.12.2-1.1.4            | forbidden_arcanus-1.12.2-1.1.4.jar               | None                                     |
+       | L     | fusion                     | 1.3.12                  | fusion-1.3.12-forge-mc1.12.jar                   | None                                     |
+       | L     | geckolib3                  | 3.0.30                  | geckolib-forge-1.12.2-3.0.31.jar                 | None                                     |
+       | L     | hammercore                 | 12.2.66                 | HammerLib-1.12.2-12.2.66.jar                     | None                                     |
+       | L     | waila                      | 1.8.26                  | Hwyla-1.8.26-B41_1.12.2.jar                      | None                                     |
+       | L     | iceandfire                 | 1.9.1                   | iceandfire-1.9.1-1.12.2.jar                      | None                                     |
+       | L     | immersivepetroleum         | 1.1.10                  | immersivepetroleum-1.12.2-1.1.10.jar             | None                                     |
+       | L     | ironbackpacks              | 1.12.2-3.0.8-12         | IronBackpacks-1.12.2-3.0.8-12.jar                | None                                     |
+       | L     | ironchest                  | 1.12.2-7.0.67.844       | ironchest_1.12.2_7.0.72.847.jar                  | None                                     |
+       | L     | jei                        | 4.16.5.1027             | jei_1.12.2-4.16.5.1027.jar                       | None                                     |
+       | L     | jeiintegration             | 1.6.0                   | jeiintegration_1.12.2-1.6.0.jar                  | None                                     |
+       | L     | jeid                       | 1.0.4-SNAPSHOT          | JustEnoughIDs-1.0.4-SNAPSHOT-thin.jar            | None                                     |
+       | L     | modernbetaforge            | 1.9.6.0                 | modernbetaforge-1.12.2-1.9.6.0.jar               | None                                     |
+       | L     | mowziesmobs                | 1.5.8                   | mowziesmobs_1.12.2_1.5.8.jar                     | None                                     |
+       | L     | mysticalagradditions       | 1.3.2                   | MysticalAgradditions-1.12.2-1.3.2.jar            | None                                     |
+       | L     | mysticalagriculture        | 1.7.5                   | MysticalAgriculture-1.12.2-1.7.5.jar             | None                                     |
+       | L     | patchouli                  | 1.0-23.6                | Patchouli-1.0-23.6.jar                           | None                                     |
+       | L     | projecte                   | 1.12.2-PE1.4.1          | ProjectE-1.12.2-PE1.4.1.jar                      | None                                     |
+       | L     | quark                      | r1.6-179                | Quark-r1.6-179.jar                               | None                                     |
+       | L     | raolcraft                  | 2.4.0.1                 | RaolCraft+Omega+2.4.0.1+for+MC+1.12.2.jar        | None                                     |
+       | L     | roguelike                  | 2.4.6                   | RoguelikeDungeonsFnarEdition-1.12.2-2.4.6.jar    | None                                     |
+       | L     | ruins                      | 17.2                    | Ruins-1.12.2.jar                                 | None                                     |
+       | L     | storagenetwork             | 2.0.1                   | SimpleStorageNetwork-1.12.2-2.0.1.jar            | None                                     |
+       | L     | spartanfire                | 0.08                    | spartanfire-0.08.jar                             | None                                     |
+       | L     | spartanshields             | 1.5.5                   | SpartanShields-1.12.2-1.5.5.jar                  | None                                     |
+       | L     | spartantwilight            | 1.2.0                   | spartantwilight-1.12.2-1.2.0.jar                 | None                                     |
+       | L     | spartanweaponry            | 1.6.1                   | SpartanWeaponry-1.12.2-1.6.1.jar                 | None                                     |
+       | L     | spartanweaponryarcana      | beta 1.0.3              | SpartanWeaponryArcana-1.12.2-beta-1.0.3.jar      | None                                     |
+       | L     | tan_huge_trees             | 1.0.3.4                 | TanHugeTrees-1.12.2-1.0.3.4.jar                  | None                                     |
+       | L     | tc_integration             | 1.4.1-1.12.2            | tc_integration-1.4.1-1.12.2.jar                  | None                                     |
+       | L     | tfspellpack                | 1.1.1                   | tfspellpack-1.1.1.jar                            | None                                     |
+       | L     | thaumcraft                 | 6.1.BETA26              | Thaumcraft_1.12.2_6.1.BETA26.jar                 | None                                     |
+       | L     | thaumadditions             | 12.7.9                  | ThaumicAdditions-1.12.2-12.7.9.jar               | None                                     |
+       | L     | thaumicaugmentation        | 1.12.2-2.1.14           | ThaumicAugmentation-1.12.2-2.1.14.jar            | None                                     |
+       | L     | thaumicjei                 | 1.6.0                   | ThaumicJEI-1.12.2-1.7.0.jar                      | None                                     |
+       | L     | thaumictinkerer            | 1.12.2-5.0-620a0c5      | thaumictinkerer-1.12.2-5.0-620a0c5.jar           | None                                     |
+       | L     | thaumicwonders             | 1.8.4                   | thaumicwonders-1.8.4.jar                         | None                                     |
+       | L     | tlauncher_custom_cape_skin | 1.4                     | tlskincape1.12.2-1.4.jar                         | None                                     |
+       | L     | tombstone                  | 4.8.0                   | tombstone-1.12.2-4.8.0.jar                       | None                                     |
+       | L     | totemic                    | 1.12.2-0.11.7           | Totemic-1.12.2-0.11.7.jar                        | None                                     |
+       | L     | treechopper                | 1.2.4                   | TreeChopper-1.12.2-1.2.4.jar                     | None                                     |
+       | L     | xat                        | 0.33.3                  | Trinkets%20and%20Baubles-Forge-1.12.2-0.33.3.jar | None                                     |
+       | L     | twilightforest             | 3.11.1021               | twilightforest-1.12.2-3.11.1021-universal.jar    | None                                     |
+       | L     | unidict                    | 1.12.2-3.0.10           | UniDict-1.12.2-3.0.10.jar                        | None                                     |
+       | L     | wailaharvestability        | 1.1.12                  | WailaHarvestability-mc1.12-1.1.12.jar            | None                                     |
+       | L     | wanionlib                  | 1.12.2-2.91             | WanionLib-1.12.2-2.91.jar                        | None                                     |
+       | L     | waystones                  | 4.1.0                   | Waystones_1.12.2-4.1.0.jar                       | None                                     |
+       | L     | wizardryutils              | 1.3.0                   | wizardryutils-1.3.1.jar                          | None                                     |
+       | L     | xaerolib                   | 1.7.1                   | xaerolib-forge-1.12.2-1.7.1.jar                  | None                                     |
+       | L     | xaerominimap               | 26.4.2                  | xaerominimap-forge-1.12.2-26.4.2.jar             | None                                     |
+       | L     | recipehandler              | 0.14                    | YARCF-0.14(1.12.2).jar                           | None                                     |
+       | L     | betteranimalsplus          | 9.0.1                   | betteranimalsplus-1.12.2-9.0.1.jar               | None                                     |
+       | L     | mospells                   | 1.12.2-1.0.4            | MoSpells-1.12.2-1.0.4.jar                        | None                                     |
+       | L     | ancientspellcraft          | 1.12.2-INDEV            | AncientSpellcraft-1.12.2-1.8.3.jar               | None                                     |
+       | L     | llibrary                   | 1.7.20                  | llibrary-1.7.20-1.12.2.jar                       | None                                     |
+       | L     | immersiveengineering       | 0.12-98                 | ImmersiveEngineering-0.12-98.jar                 | None                                     |
+       | L     | structurize                | 1.12.2-0.10.277-RELEASE | structurize-1.12.2-0.10.277-RELEASE.jar          | None                                     |
+       | L     | minecolonies               | 1.12.2-0.11.837-ALPHA   | minecolonies-1.12.2-0.11.837-ALPHA-universal.jar | None                                     |
+       | L     | betteranimals              | 5.5.0                   | betteranimals-1.12.2-5.5.0.jar                   | None                                     |
+  Loaded coremods (and transformers): FermiumBooter (%60FermiumBooter-1.5.0.jar)
+                                        
+                                      IELoadingPlugin (ImmersiveEngineering-core-0.12-98.jar)
+                                        blusunrize.immersiveengineering.common.asm.IEClassTransformer
+                                      SpartanWeaponry-MixinLoader (SpartanWeaponry-1.12.2-1.6.1.jar)
+                                        
+                                      FermiumASM (fermiumasm-5.31.jar)
+                                        
+                                      XaeroMinimapPlugin (xaerominimap-forge-1.12.2-26.4.2.jar)
+                                        xaero.common.core.transformer.ChunkTransformer
+                                        xaero.common.core.transformer.NetHandlerPlayClientTransformer
+                                        xaero.common.core.transformer.EntityPlayerTransformer
+                                        xaero.common.core.transformer.AbstractClientPlayerTransformer
+                                        xaero.common.core.transformer.WorldClientTransformer
+                                        xaero.common.core.transformer.EntityPlayerMPTransformer
+                                        xaero.common.core.transformer.EntityPlayerSPTransformer
+                                        xaero.common.core.transformer.PlayerListTransformer
+                                        xaero.common.core.transformer.SaveFormatTransformer
+                                        xaero.common.core.transformer.GuiIngameForgeTransformer
+                                        xaero.common.core.transformer.KeyBindingTransformer
+                                        xaero.common.core.transformer.MinecraftServerTransformer
+                                        xaero.common.core.transformer.ModelRendererTransformer
+                                        xaero.common.core.transformer.ClientWaystonesTransformer
+                                      Fusion Plugin (fusion-1.3.12-forge-mc1.12.jar)
+                                        
+                                      Quark Plugin (Quark-r1.6-179.jar)
+                                        vazkii.quark.base.asm.ClassTransformer
+                                      TARCore (ThaumicAdditions-1.12.2-12.7.9.jar)
+                                        org.zeith.thaumicadditions.asm.TARTransformer
+                                      WitcheryLoadingPlugin (WitcheryResurrected-1.12.2-0.5.2.4-forge-all.jar)
+                                        net.msrandom.witchery.asm.WitcheryLoadingPlugin$Transformer
+                                      AncientSpellcraftCore (AncientSpellcraft-1.12.2-1.8.3.jar)
+                                        
+                                      HCASM (HammerLib-1.12.2-12.2.66.jar)
+                                        com.zeitheron.hammercore.asm.HammerCoreTransformer
+                                      iceandfire (iceandfire-1.9.1-1.12.2.jar)
+                                        com.github.alexthe666.iceandfire.patcher.IceAndFireRuntimePatcher
+                                      UniDictCoreMod (UniDict-1.12.2-3.0.10.jar)
+                                        wanion.unidict.core.UniDictCoreModTransformer
+                                      llibrary (llibrary-core-1.0.11-1.12.2.jar)
+                                        net.ilexiconn.llibrary.server.core.plugin.LLibraryTransformer
+                                        net.ilexiconn.llibrary.server.core.patcher.LLibraryRuntimePatcher
+                                      AstralCore (astralsorcery-1.12.2-1.10.27.jar)
+                                        
+                                      CorePlugin (xaerolib-forge-1.12.2-1.7.1.jar)
+                                        xaero.lib.core.transformer.PlayerListTransformer
+                                        xaero.lib.core.transformer.EntityPlayerMPTransformer
+                                        xaero.lib.core.transformer.NetHandlerPlayClientTransformer
+                                        xaero.lib.core.transformer.WorldClientTransformer
+                                      JustEnoughIDs Extension Plugin (JustEnoughIDs-1.0.4-SNAPSHOT-thin.jar)
+                                        org.dimdev.jeid.JEIDTransformer
+                                      MixinBooter (!mixinbooter-11.13.jar)
+                                        
+                                      TLSkinCapeHookLoader (tlskincape1.12.2-1.4.jar)
+                                        gloomyfolken.hooklib.minecraft.PrimaryClassTransformer
+                                      Thaumic Augmentation Core Plugin (ThaumicAugmentation-1.12.2-2.1.14.jar)
+                                        thecodex6824.thaumicaugmentation.core.TATransformer
+  GL info: ' Vendor: 'Intel' Version: '4.6 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.2' Renderer: 'Mesa Intel(R) Graphics (ADL GT2)'
+  Suspected Mods: Forge Mod Loader (FML), Minecraft Forge (forge)
+  Launched Version: MagicLord
+  LWJGL: 2.9.4
+  OpenGL: Mesa Intel(R) Graphics (ADL GT2) GL version 4.6 (Compatibility Profile) Mesa 25.2.8-0ubuntu0.24.04.2, Intel
+  GL Caps: Using GL 1.3 multitexturing.
+           Using GL 1.3 texture combiners.
+           Using framebuffer objects because OpenGL 3.0 is supported and separate blending is supported.
+           Shaders are available because OpenGL 2.1 is supported.
+           VBOs are available because OpenGL 1.5 is supported.
+  Using VBOs: Yes
+  Is Modded: Definitely; Client brand changed to 'fml,forge'
+  Type: Client (map_client.txt)
+  Resource Packs: 
+  Current Language: ~~ERROR~~ NullPointerException: null
+  Profiler Position: N/A (disabled)
+  CPU: 16x 12th Gen Intel(R) Core(TM) i7-12650H

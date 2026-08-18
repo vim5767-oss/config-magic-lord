@@ -1,0 +1,365 @@
+[23:57:44] [main/DEBUG] [CleanMix]: Preparing config mixin.mixinbooter.init.json
+[23:57:44] [main/DEBUG] [CleanMix]: Registering new injector for @Inject with org.spongepowered.asm.mixin.injection.struct.CallbackInjectionInfo
+[23:57:44] [main/DEBUG] [CleanMix]: Registering new injector for @ModifyArg with org.spongepowered.asm.mixin.injection.struct.ModifyArgInjectionInfo
+[23:57:44] [main/DEBUG] [CleanMix]: Registering new injector for @ModifyArgs with org.spongepowered.asm.mixin.injection.struct.ModifyArgsInjectionInfo
+[23:57:44] [main/DEBUG] [CleanMix]: Registering new injector for @Redirect with org.spongepowered.asm.mixin.injection.struct.RedirectInjectionInfo
+[23:57:44] [main/DEBUG] [CleanMix]: Registering new injector for @ModifyVariable with org.spongepowered.asm.mixin.injection.struct.ModifyVariableInjectionInfo
+[23:57:44] [main/DEBUG] [CleanMix]: Registering new injector for @ModifyConstant with org.spongepowered.asm.mixin.injection.struct.ModifyConstantInjectionInfo
+[23:57:44] [main/DEBUG] [CleanMix]: Preparing mixin.mixinbooter.init.json (3)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.jeid.init.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.fermiumbooter.init.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.jeid.init.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.fermiumbooter.init.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Registering new injector for @SugarWrapper with com.llamalad7.mixinextras.sugar.impl.SugarWrapperInjectionInfo
+[23:57:48] [main/DEBUG] [CleanMix]: Registering new injector for @FactoryRedirectWrapper with com.llamalad7.mixinextras.wrapper.factory.FactoryRedirectWrapperInjectionInfo
+[23:57:48] [main/DEBUG] [CleanMix]: Registering new injector for @ExpressionInjectorWrapper with com.llamalad7.mixinextras.expression.impl.wrapper.ExpressionInjectorWrapperInjectionInfo
+[23:57:48] [main/DEBUG] [CleanMix]: Mixing JEIDMixinLoader from mixins.jeid.init.json into net.minecraftforge.fml.common.Loader
+[23:57:48] [main/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.init.json:JEIDMixinLoader from mod jeid -> net.minecraftforge.fml.common.Loader
+[23:57:48] [main/DEBUG] [CleanMix]: Mixing FermiumMixinLoader from mixins.fermiumbooter.init.json into net.minecraftforge.fml.common.Loader
+[23:57:48] [main/INFO] [MixinBooter/Audit]: APPLY mixins.fermiumbooter.init.json:FermiumMixinLoader from mod fermiumbooter -> net.minecraftforge.fml.common.Loader
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.jeid.core.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config spartanweaponry.mixins.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config ancientspellcraft.minecraft.client.mixins.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config ancientspellcraft.minecraft.mixins.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.modernbetaforge.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.resolve_mc2071.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.recipes.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.internal.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.fix_mc_skindownloading.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.misc_fluidregistry.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.forgefixes.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.crashes.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.fix_mc129057.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.rendering.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.efficienthashing.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.stripitemstack.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.lockcode.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.fermiumbooter.crashreport.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.datastructures_modelmanager.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.vanities.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.vfix_bugfixes.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.fix_mc186052.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.capability.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.registries.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.screenshot.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.searchtree_vanilla.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.bucket.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing config mixins.priorities.json
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.jeid.core.json (16)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing spartanweaponry.mixins.json (4)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing ancientspellcraft.minecraft.client.mixins.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing ancientspellcraft.minecraft.mixins.json (6)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.modernbetaforge.json (16)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.resolve_mc2071.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.recipes.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.internal.json (7)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.fix_mc_skindownloading.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.misc_fluidregistry.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.forgefixes.json (4)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.crashes.json (10)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.fix_mc129057.json (2)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.rendering.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.efficienthashing.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.stripitemstack.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.lockcode.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.fermiumbooter.crashreport.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.datastructures_modelmanager.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.vanities.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.vfix_bugfixes.json (5)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.fix_mc186052.json (2)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.capability.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.registries.json (2)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.screenshot.json (3)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.searchtree_vanilla.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.bucket.json (1)
+[23:57:48] [main/DEBUG] [CleanMix]: Preparing mixins.priorities.json (2)
+[23:57:49] [main/DEBUG] [CleanMix]: Prepared 94 mixins in 0,540 sec (5,7ms avg) (0ms load, 0ms transform, 0ms plugin)
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing MinecraftMixin from mixins.crashes.json into net.minecraft.client.Minecraft
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$addInfoToCrash$4()Ljava/lang/String; to mde7d944$normalasm$lambda$addInfoToCrash$4$0 in mixins.crashes.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$addInfoToCrash$3()Ljava/lang/String; to mde7d944$normalasm$lambda$addInfoToCrash$3$1 in mixins.crashes.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$checkForF3C$2()Ljava/lang/Object; to mde7d944$normalasm$lambda$checkForF3C$2$2 in mixins.crashes.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$checkForF3C$1()V to mde7d944$normalasm$lambda$checkForF3C$1$3 in mixins.crashes.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$showWarningScreen$0(Lnet/minecraft/crash/CrashReport;)V to mde7d944$normalasm$lambda$showWarningScreen$0$4 in mixins.crashes.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:MinecraftMixin from mod normalasm -> net.minecraft.client.Minecraft
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing MinecraftMixin from mixins.fix_mc186052.json into net.minecraft.client.Minecraft
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY mixins.fix_mc186052.json:MinecraftMixin from mod normalasm -> net.minecraft.client.Minecraft
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing MinecraftMixin from mixins.screenshot.json into net.minecraft.client.Minecraft
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY mixins.screenshot.json:MinecraftMixin from mod normalasm -> net.minecraft.client.Minecraft
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing MinecraftMixin from mixins.searchtree_vanilla.json into net.minecraft.client.Minecraft
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$redirectToJeiSearchTree$9(Lnet/minecraft/item/ItemStack;)Ljava/lang/Iterable; to mde7d944$normalasm$lambda$redirectToJeiSearchTree$9$5 in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$redirectToJeiSearchTree$8(Lnet/minecraft/item/ItemStack;)Ljava/lang/Iterable; to mde7d944$normalasm$lambda$redirectToJeiSearchTree$8$6 in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$null$7(Ljava/lang/String;)Z to mde7d944$normalasm$lambda$null$7$7 in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$redirectToJeiSearchTree$6(Lnet/minecraft/client/gui/recipebook/RecipeList;)Ljava/lang/Iterable; to mde7d944$normalasm$lambda$redirectToJeiSearchTree$6$8 in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$null$5(Lnet/minecraft/client/gui/recipebook/RecipeList;)Ljava/util/Iterator; to mde7d944$normalasm$lambda$null$5$9 in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$null$4(Lnet/minecraft/item/crafting/IRecipe;)Lnet/minecraft/util/ResourceLocation; to mde7d944$normalasm$lambda$null$4$a in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$redirectToJeiSearchTree$3(Lnet/minecraft/client/gui/recipebook/RecipeList;)Ljava/lang/Iterable; to mde7d944$normalasm$lambda$redirectToJeiSearchTree$3$b in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$null$2(Lnet/minecraft/client/gui/recipebook/RecipeList;)Ljava/util/Iterator; to mde7d944$normalasm$lambda$null$2$c in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$null$1(Ljava/lang/String;)Z to mde7d944$normalasm$lambda$null$1$d in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$null$0(Lnet/minecraft/item/crafting/IRecipe;)Ljava/util/stream/Stream; to mde7d944$normalasm$lambda$null$0$e in mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY mixins.searchtree_vanilla.json:MinecraftMixin from mod normalasm -> net.minecraft.client.Minecraft
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing client.MixinWorld from mixins.modernbetaforge.json into net.minecraft.world.World
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:client.MixinWorld from mod modernbetaforge -> net.minecraft.world.World
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing EntityLivingBaseMixin from spartanweaponry.mixins.json into net.minecraft.entity.EntityLivingBase
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY spartanweaponry.mixins.json:EntityLivingBaseMixin from mod spartanweaponry -> net.minecraft.entity.EntityLivingBase
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing MixinIsEntityUndead from ancientspellcraft.minecraft.mixins.json into net.minecraft.entity.EntityLivingBase
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.minecraft.mixins.json:MixinIsEntityUndead from mod ancientspellcraft -> net.minecraft.entity.EntityLivingBase
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing MixinEntity from mixins.vfix_bugfixes.json into net.minecraft.entity.Entity
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY mixins.vfix_bugfixes.json:MixinEntity from mod normalasm -> net.minecraft.entity.Entity
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing EntityMixin from mixins.crashes.json into net.minecraft.entity.Entity
+[23:57:49] [main/DEBUG] [CleanMix]: Renaming synthetic method lambda$onAddEntityCrashInfo$0()Ljava/lang/String; to mde7d944$normalasm$lambda$onAddEntityCrashInfo$0$0 in mixins.crashes.json:EntityMixin from mod normalasm
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:EntityMixin from mod normalasm -> net.minecraft.entity.Entity
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing mc2071.EntityPlayerSPMixin from mixins.resolve_mc2071.json into net.minecraft.client.entity.EntityPlayerSP
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY mixins.resolve_mc2071.json:mc2071.EntityPlayerSPMixin from mod normalasm -> net.minecraft.client.entity.EntityPlayerSP
+[23:57:49] [main/DEBUG] [CleanMix]: Mixing UtilMixin from mixins.crashes.json into net.minecraft.util.Util
+[23:57:49] [main/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:UtilMixin from mod normalasm -> net.minecraft.util.Util
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing MinecraftServerMixin from mixins.priorities.json into net.minecraft.server.MinecraftServer
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.priorities.json:MinecraftServerMixin from mod normalasm -> net.minecraft.server.MinecraftServer
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing RegistrySimpleMixin from mixins.registries.json into net.minecraft.util.registry.RegistrySimple
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.registries.json:RegistrySimpleMixin from mod normalasm -> net.minecraft.util.registry.RegistrySimple
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing MixinGameData from mixins.jeid.core.json into net.minecraftforge.registries.GameData
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:MixinGameData from mod jeid -> net.minecraftforge.registries.GameData
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing MixinBlock from mixins.jeid.core.json into net.minecraft.block.Block
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:MixinBlock from mod jeid -> net.minecraft.block.Block
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing EntityEntryMixin from mixins.forgefixes.json into net.minecraftforge.fml.common.registry.EntityEntry
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.forgefixes.json:EntityEntryMixin from mod normalasm -> net.minecraftforge.fml.common.registry.EntityEntry
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing ItemStackMixin from mixins.internal.json into net.minecraft.item.ItemStack
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.internal.json:ItemStackMixin from mod normalasm -> net.minecraft.item.ItemStack
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing ItemStackMixin from mixins.stripitemstack.json into net.minecraft.item.ItemStack
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.stripitemstack.json:ItemStackMixin from mod normalasm -> net.minecraft.item.ItemStack
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing ItemStackMixin from mixins.capability.json into net.minecraft.item.ItemStack
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.capability.json:ItemStackMixin from mod normalasm -> net.minecraft.item.ItemStack
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing MixinItemPotion from ancientspellcraft.minecraft.mixins.json into net.minecraft.item.ItemPotion
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.minecraft.mixins.json:MixinItemPotion from mod ancientspellcraft -> net.minecraft.item.ItemPotion
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing MixinWorldGenTrees from mixins.modernbetaforge.json into net.minecraft.world.gen.feature.WorldGenTrees
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:MixinWorldGenTrees from mod modernbetaforge -> net.minecraft.world.gen.feature.WorldGenTrees
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing BlockPosMixin from mixins.efficienthashing.json into net.minecraft.util.math.BlockPos
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.efficienthashing.json:BlockPosMixin from mod normalasm -> net.minecraft.util.math.BlockPos
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing TileEntityMixin from mixins.internal.json into net.minecraft.tileentity.TileEntity
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.internal.json:TileEntityMixin from mod normalasm -> net.minecraft.tileentity.TileEntity
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Mixing TileEntityMixin from mixins.crashes.json into net.minecraft.tileentity.TileEntity
+[23:57:50] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$onAddEntityCrashInfo$0()Ljava/lang/String; to mde7d944$normalasm$lambda$onAddEntityCrashInfo$0$0 in mixins.crashes.json:TileEntityMixin from mod normalasm
+[23:57:50] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:TileEntityMixin from mod normalasm -> net.minecraft.tileentity.TileEntity
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing EntityArrowMixin from spartanweaponry.mixins.json into net.minecraft.entity.projectile.EntityArrow
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY spartanweaponry.mixins.json:EntityArrowMixin from mod spartanweaponry -> net.minecraft.entity.projectile.EntityArrow
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing IEntityArrowAccessor from spartanweaponry.mixins.json into net.minecraft.entity.projectile.EntityArrow
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY spartanweaponry.mixins.json:IEntityArrowAccessor from mod spartanweaponry -> net.minecraft.entity.projectile.EntityArrow
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS com.oblivioussp.spartanweaponry.mixin.IEntityArrowAccessor
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing MixinEntityPlayerMP from mixins.vfix_bugfixes.json into net.minecraft.entity.player.EntityPlayerMP
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.vfix_bugfixes.json:MixinEntityPlayerMP from mod normalasm -> net.minecraft.entity.player.EntityPlayerMP
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing MixinItemEnchantedBook from mixins.jeid.core.json into net.minecraft.item.ItemEnchantedBook
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:MixinItemEnchantedBook from mod jeid -> net.minecraft.item.ItemEnchantedBook
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing EntityArmorStandMixin from spartanweaponry.mixins.json into net.minecraft.entity.item.EntityArmorStand
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY spartanweaponry.mixins.json:EntityArmorStandMixin from mod spartanweaponry -> net.minecraft.entity.item.EntityArmorStand
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing MixinEntityCreeper from ancientspellcraft.minecraft.mixins.json into net.minecraft.entity.monster.EntityCreeper
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$addFearCatEyeCharm$1(Lnet/minecraft/entity/player/EntityPlayer;)Z to mde7d944$ancientspell$lambda$addFearCatEyeCharm$1$0 in ancientspellcraft.minecraft.mixins.json:MixinEntityCreeper from mod ancientspellcraft
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$addFearCatEyeCharm$0(Lnet/minecraft/entity/ai/EntityAITasks$EntityAITaskEntry;)Z to mde7d944$ancientspell$lambda$addFearCatEyeCharm$0$1 in ancientspellcraft.minecraft.mixins.json:MixinEntityCreeper from mod ancientspellcraft
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.minecraft.mixins.json:MixinEntityCreeper from mod ancientspellcraft -> net.minecraft.entity.monster.EntityCreeper
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing MixinStatList from mixins.jeid.core.json into net.minecraft.stats.StatList
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:MixinStatList from mod jeid -> net.minecraft.stats.StatList
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing MixinListEnchantedBookForEmeralds from ancientspellcraft.minecraft.mixins.json into net.minecraft.entity.passive.EntityVillager$ListEnchantedBookForEmeralds
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.minecraft.mixins.json:MixinListEnchantedBookForEmeralds from mod ancientspellcraft -> net.minecraft.entity.passive.EntityVillager$ListEnchantedBookForEmeralds
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing FMLCommonHandlerMixin from mixins.vanities.json into net.minecraftforge.fml.common.FMLCommonHandler
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.vanities.json:FMLCommonHandlerMixin from mod normalasm -> net.minecraftforge.fml.common.FMLCommonHandler
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing FurnaceRecipesMixin from mixins.recipes.json into net.minecraft.item.crafting.FurnaceRecipes
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.recipes.json:FurnaceRecipesMixin from mod normalasm -> net.minecraft.item.crafting.FurnaceRecipes
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing MixinWorldInfo from mixins.jeid.core.json into net.minecraft.world.storage.WorldInfo
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:MixinWorldInfo from mod jeid -> net.minecraft.world.storage.WorldInfo
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing MixinAnvilChunkLoader from mixins.jeid.core.json into net.minecraft.world.chunk.storage.AnvilChunkLoader
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:MixinAnvilChunkLoader from mod jeid -> net.minecraft.world.chunk.storage.AnvilChunkLoader
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing client.MixinEntityRenderer from mixins.modernbetaforge.json into net.minecraft.client.renderer.EntityRenderer
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:client.MixinEntityRenderer from mod modernbetaforge -> net.minecraft.client.renderer.EntityRenderer
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing client.accessor.AccessorEntityRenderer from mixins.modernbetaforge.json into net.minecraft.client.renderer.EntityRenderer
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:client.accessor.AccessorEntityRenderer from mod modernbetaforge -> net.minecraft.client.renderer.EntityRenderer
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mod.bespectacled.modernbetaforge.mixin.client.accessor.AccessorEntityRenderer
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing accessor.AccessorWorldProvider from mixins.modernbetaforge.json into net.minecraft.world.WorldProvider
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:accessor.AccessorWorldProvider from mod modernbetaforge -> net.minecraft.world.WorldProvider
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mod.bespectacled.modernbetaforge.mixin.accessor.AccessorWorldProvider
+[23:57:51] [Client thread/DEBUG] [CleanMix]: Mixing ModelManagerMixin from mixins.datastructures_modelmanager.json into net.minecraft.client.renderer.block.model.ModelManager
+[23:57:51] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.datastructures_modelmanager.json:ModelManagerMixin from mod normalasm -> net.minecraft.client.renderer.block.model.ModelManager
+[23:57:53] [Client thread/DEBUG] [CleanMix]: Mixing mc129057.InventoryPlayerMixin from mixins.fix_mc129057.json into net.minecraft.entity.player.InventoryPlayer
+[23:57:53] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.fix_mc129057.json:mc129057.InventoryPlayerMixin from mod normalasm -> net.minecraft.entity.player.InventoryPlayer
+[23:57:53] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mirror.normalasm.common.mcfixes.mixins.mc129057.InventoryPlayerMixin
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing IntegratedServerMixin from mixins.crashes.json into net.minecraft.server.integrated.IntegratedServer
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:IntegratedServerMixin from mod normalasm -> net.minecraft.server.integrated.IntegratedServer
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing client.MixinIntegratedServer from mixins.vfix_bugfixes.json into net.minecraft.server.integrated.IntegratedServer
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.vfix_bugfixes.json:client.MixinIntegratedServer from mod normalasm -> net.minecraft.server.integrated.IntegratedServer
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing CrashReportMixin from mixins.crashes.json into net.minecraft.crash.CrashReport
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$afterPopulateEnvironment$0()Ljava/lang/String; to mde7d944$normalasm$lambda$afterPopulateEnvironment$0$0 in mixins.crashes.json:CrashReportMixin from mod normalasm
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:CrashReportMixin from mod normalasm -> net.minecraft.crash.CrashReport
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing CrashReportMixin from mixin.mixinbooter.init.json into net.minecraft.crash.CrashReport
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixin.mixinbooter.init.json:CrashReportMixin from mod mixinbooter -> net.minecraft.crash.CrashReport
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing CrashReportAppender from mixins.fermiumbooter.crashreport.json into net.minecraft.crash.CrashReport
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.fermiumbooter.crashreport.json:CrashReportAppender from mod fermiumbooter -> net.minecraft.crash.CrashReport
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing CrashReportCategoryMixin from mixins.crashes.json into net.minecraft.crash.CrashReportCategory
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:CrashReportCategoryMixin from mod normalasm -> net.minecraft.crash.CrashReportCategory
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing CrashReportCategory_EntryInvoker from mixins.crashes.json into net.minecraft.crash.CrashReportCategory$Entry
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:CrashReportCategory_EntryInvoker from mod normalasm -> net.minecraft.crash.CrashReportCategory$Entry
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mirror.normalasm.common.crashes.mixins.CrashReportCategory_EntryInvoker
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing FluidRegistryMixin from mixins.misc_fluidregistry.json into net.minecraftforge.fluids.FluidRegistry
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.misc_fluidregistry.json:FluidRegistryMixin from mod normalasm -> net.minecraftforge.fluids.FluidRegistry
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing LoadControllerMixin from mixins.internal.json into net.minecraftforge.fml.common.LoadController
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.internal.json:LoadControllerMixin from mod normalasm -> net.minecraftforge.fml.common.LoadController
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing LoadControllerMixin from mixin.mixinbooter.init.json into net.minecraftforge.fml.common.LoadController
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixin.mixinbooter.init.json:LoadControllerMixin from mod mixinbooter -> net.minecraftforge.fml.common.LoadController
+[23:57:54] [Client thread/DEBUG] [CleanMix]: Mixing ASMModParserMixin from mixin.mixinbooter.init.json into net.minecraftforge.fml.common.discovery.asm.ASMModParser
+[23:57:54] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixin.mixinbooter.init.json:ASMModParserMixin from mod mixinbooter -> net.minecraftforge.fml.common.discovery.asm.ASMModParser
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config mixins.jeid.modsupport.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config mixins.jeid.twilightforest.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config mixins.searchtree_mod.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config mixins.modfixes_astralsorcery.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config mixins.modfixes_ebwizardry.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config mixins.capability_astralsorcery.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config mixins.modfixes_immersiveengineering.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config mixins.modfixes_disable_broken_particles.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing mixins.jeid.modsupport.json (27)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing mixins.jeid.twilightforest.json (3)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing mixins.searchtree_mod.json (1)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing mixins.modfixes_astralsorcery.json (3)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing mixins.modfixes_ebwizardry.json (1)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing mixins.capability_astralsorcery.json (2)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing mixins.modfixes_immersiveengineering.json (1)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing mixins.modfixes_disable_broken_particles.json (2)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Prepared 40 mixins in 0.592 sec (14.8ms avg) (0ms load, 0ms transform, 0ms plugin)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config ancientspellcraft.ebwizardry.client.mixins.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing config ancientspellcraft.ebwizardry.mixins.json
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing ancientspellcraft.ebwizardry.client.mixins.json (1)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Preparing ancientspellcraft.ebwizardry.mixins.json (8)
+[23:57:57] [Client thread/DEBUG] [CleanMix]: Prepared 9 mixins in 0.603 sec (67.0ms avg) (0ms load, 0ms transform, 0ms plugin)
+[23:57:58] [Client thread/DEBUG] [CleanMix]: Mixing client.MixinRenderGlobal from mixins.jeid.core.json into net.minecraft.client.renderer.RenderGlobal
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:client.MixinRenderGlobal from mod jeid -> net.minecraft.client.renderer.RenderGlobal
+[23:57:58] [Client thread/DEBUG] [CleanMix]: Mixing TextureMapAccessor from mixins.internal.json into net.minecraft.client.renderer.texture.TextureMap
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.internal.json:TextureMapAccessor from mod normalasm -> net.minecraft.client.renderer.texture.TextureMap
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mirror.normalasm.common.internal.mixins.TextureMapAccessor
+[23:57:58] [Client thread/DEBUG] [CleanMix]: Mixing MixinChunk from mixins.jeid.core.json into net.minecraft.world.chunk.Chunk
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:MixinChunk from mod jeid -> net.minecraft.world.chunk.Chunk
+[23:57:58] [Client thread/DEBUG] [CleanMix]: Mixing client.MixinChunk from mixins.jeid.core.json into net.minecraft.world.chunk.Chunk
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:client.MixinChunk from mod jeid -> net.minecraft.world.chunk.Chunk
+[23:57:58] [Client thread/DEBUG] [CleanMix]: Mixing ChunkMixin from mixins.forgefixes.json into net.minecraft.world.chunk.Chunk
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.forgefixes.json:ChunkMixin from mod normalasm -> net.minecraft.world.chunk.Chunk
+[23:57:58] [Client thread/DEBUG] [CleanMix]: Mixing DimensionTypeMixin from mixins.forgefixes.json into net.minecraft.world.DimensionType
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.forgefixes.json:DimensionTypeMixin from mod normalasm -> net.minecraft.world.DimensionType
+[23:57:58] [Client thread/DEBUG] [CleanMix]: Mixing TextureAtlasSpriteAccessor from mixins.internal.json into net.minecraft.client.renderer.texture.TextureAtlasSprite
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.internal.json:TextureAtlasSpriteAccessor from mod normalasm -> net.minecraft.client.renderer.texture.TextureAtlasSprite
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mirror.normalasm.common.internal.mixins.TextureAtlasSpriteAccessor
+[23:57:58] [Client thread/DEBUG] [CleanMix]: Mixing MixinBlockTFMagicLogSpecial from mixins.jeid.twilightforest.json into twilightforest.block.BlockTFMagicLogSpecial
+[23:57:58] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.twilightforest.json:MixinBlockTFMagicLogSpecial from mod jeid -> twilightforest.block.BlockTFMagicLogSpecial
+[23:58:02] [Client thread/DEBUG] [CleanMix]: Mixing MixinEntityDamageSource from ancientspellcraft.minecraft.mixins.json into net.minecraft.util.EntityDamageSource
+[23:58:02] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.minecraft.mixins.json:MixinEntityDamageSource from mod ancientspellcraft -> net.minecraft.util.EntityDamageSource
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Mixing TextureManagerAccessor from mixins.internal.json into net.minecraft.client.renderer.texture.TextureManager
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.internal.json:TextureManagerAccessor from mod normalasm -> net.minecraft.client.renderer.texture.TextureManager
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Mixing TextureManagerExpansion from mixins.fix_mc186052.json into net.minecraft.client.renderer.texture.TextureManager
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.fix_mc186052.json:TextureManagerExpansion from mod normalasm -> net.minecraft.client.renderer.texture.TextureManager
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mirror.normalasm.common.internal.mixins.TextureManagerAccessor
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mirror.normalasm.client.mcfixes.mixins.mc186052.TextureManagerExpansion
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Mixing BufferBuilderMixin from mixins.crashes.json into net.minecraft.client.renderer.BufferBuilder
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:BufferBuilderMixin from mod normalasm -> net.minecraft.client.renderer.BufferBuilder
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Mixing MixinWizardryItems from ancientspellcraft.ebwizardry.mixins.json into electroblob.wizardry.registry.WizardryItems
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.ebwizardry.mixins.json:MixinWizardryItems from mod ancientspellcraft -> electroblob.wizardry.registry.WizardryItems
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Mixing MixinItemArtefact from ancientspellcraft.ebwizardry.mixins.json into electroblob.wizardry.item.ItemArtefact
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.ebwizardry.mixins.json:MixinItemArtefact from mod ancientspellcraft -> electroblob.wizardry.item.ItemArtefact
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Mixing MixinItemWizardArmour from ancientspellcraft.ebwizardry.mixins.json into electroblob.wizardry.item.ItemWizardArmour
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.ebwizardry.mixins.json:MixinItemWizardArmour from mod ancientspellcraft -> electroblob.wizardry.item.ItemWizardArmour
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Mixing TileEntityRenderDispatcherMixin from mixins.crashes.json into net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.crashes.json:TileEntityRenderDispatcherMixin from mod normalasm -> net.minecraft.client.renderer.tileentity.TileEntityRendererDispatcher
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Mixing MixinPotionSlowTime from ancientspellcraft.ebwizardry.mixins.json into electroblob.wizardry.potion.PotionSlowTime
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$mixinPerformEffectConsistent$4(Lnet/minecraft/entity/Entity;)V to mde7d944$ancientspell$lambda$mixinPerformEffectConsistent$4$0 in ancientspellcraft.ebwizardry.mixins.json:MixinPotionSlowTime from mod ancientspellcraft
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$mixinPerformEffectConsistent$3(Lnet/minecraft/entity/Entity;)Z to mde7d944$ancientspell$lambda$mixinPerformEffectConsistent$3$1 in ancientspellcraft.ebwizardry.mixins.json:MixinPotionSlowTime from mod ancientspellcraft
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$mixinPerformEffectConsistent$2(Lnet/minecraft/entity/Entity;)Z to mde7d944$ancientspell$lambda$mixinPerformEffectConsistent$2$2 in ancientspellcraft.ebwizardry.mixins.json:MixinPotionSlowTime from mod ancientspellcraft
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$mixinPerformEffectConsistent$1(Lnet/minecraft/entity/Entity;)Z to mde7d944$ancientspell$lambda$mixinPerformEffectConsistent$1$3 in ancientspellcraft.ebwizardry.mixins.json:MixinPotionSlowTime from mod ancientspellcraft
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$mixinPerformEffectConsistent$0(Lnet/minecraft/entity/Entity;)Z to mde7d944$ancientspell$lambda$mixinPerformEffectConsistent$0$4 in ancientspellcraft.ebwizardry.mixins.json:MixinPotionSlowTime from mod ancientspellcraft
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.ebwizardry.mixins.json:MixinPotionSlowTime from mod ancientspellcraft -> electroblob.wizardry.potion.PotionSlowTime
+[23:58:03] [Client thread/DEBUG] [CleanMix]: Mixing RenderArcaneLockMixin from mixins.modfixes_ebwizardry.json into electroblob.wizardry.client.renderer.tileentity.RenderArcaneLock
+[23:58:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modfixes_ebwizardry.json:RenderArcaneLockMixin from mod normalasm -> electroblob.wizardry.client.renderer.tileentity.RenderArcaneLock
+[23:58:04] [Client thread/DEBUG] [CleanMix]: Mixing MixinItemRenderer from ancientspellcraft.minecraft.client.mixins.json into net.minecraft.client.renderer.ItemRenderer
+[23:58:04] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.minecraft.client.mixins.json:MixinItemRenderer from mod ancientspellcraft -> net.minecraft.client.renderer.ItemRenderer
+[23:58:04] [Client thread/DEBUG] [CleanMix]: Mixing ForgeEventFactoryMixin from mixins.forgefixes.json into net.minecraftforge.event.ForgeEventFactory
+[23:58:04] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.forgefixes.json:ForgeEventFactoryMixin from mod normalasm -> net.minecraftforge.event.ForgeEventFactory
+[23:58:04] [Client thread/DEBUG] [CleanMix]: Mixing LockCodeMixin from mixins.lockcode.json into net.minecraft.world.LockCode
+[23:58:04] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.lockcode.json:LockCodeMixin from mod normalasm -> net.minecraft.world.LockCode
+[23:58:04] [Client thread/DEBUG] [CleanMix]: Mixing client.ChunkRenderDispatcherMixin from mixins.priorities.json into net.minecraft.client.renderer.chunk.ChunkRenderDispatcher
+[23:58:04] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.priorities.json:client.ChunkRenderDispatcherMixin from mod normalasm -> net.minecraft.client.renderer.chunk.ChunkRenderDispatcher
+[23:58:04] [Client thread/DEBUG] [CleanMix]: Mixing BlockIEBaseMixin from mixins.modfixes_immersiveengineering.json into blusunrize.immersiveengineering.common.blocks.BlockIEBase
+[23:58:04] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modfixes_immersiveengineering.json:BlockIEBaseMixin from mod normalasm -> blusunrize.immersiveengineering.common.blocks.BlockIEBase
+[23:58:07] [Client thread/DEBUG] [CleanMix]: Mixing MixinWorldProviderHell from mixins.modernbetaforge.json into net.minecraft.world.WorldProviderHell
+[23:58:07] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:MixinWorldProviderHell from mod modernbetaforge -> net.minecraft.world.WorldProviderHell
+[23:58:07] [Client thread/DEBUG] [CleanMix]: Mixing accessor.AccessorStructureStart from mixins.modernbetaforge.json into net.minecraft.world.gen.structure.StructureStart
+[23:58:07] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:accessor.AccessorStructureStart from mod modernbetaforge -> net.minecraft.world.gen.structure.StructureStart
+[23:58:07] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mod.bespectacled.modernbetaforge.mixin.accessor.AccessorStructureStart
+[23:58:08] [Client thread/DEBUG] [CleanMix]: Mixing MixinMapGenVillageStart from mixins.modernbetaforge.json into net.minecraft.world.gen.structure.MapGenVillage$Start
+[23:58:08] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$injectStart$0(Lnet/minecraft/world/gen/structure/StructureComponent;)Z to mde7d944$modernbetafo$lambda$injectStart$0$0 in mixins.modernbetaforge.json:MixinMapGenVillageStart from mod modernbetaforge
+[23:58:08] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:MixinMapGenVillageStart from mod modernbetaforge -> net.minecraft.world.gen.structure.MapGenVillage$Start
+[23:58:08] [Client thread/DEBUG] [CleanMix]: Mixing MixinMapGenScatteredFeatureStart from mixins.modernbetaforge.json into net.minecraft.world.gen.structure.MapGenScatteredFeature$Start
+[23:58:08] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$injectStart$0(Lnet/minecraft/world/gen/structure/StructureComponent;)Z to mde7d944$modernbetafo$lambda$injectStart$0$0 in mixins.modernbetaforge.json:MixinMapGenScatteredFeatureStart from mod modernbetaforge
+[23:58:08] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:MixinMapGenScatteredFeatureStart from mod modernbetaforge -> net.minecraft.world.gen.structure.MapGenScatteredFeature$Start
+[23:58:08] [Client thread/DEBUG] [CleanMix]: Mixing MixinStructureVillagePiecesVillage from mixins.modernbetaforge.json into net.minecraft.world.gen.structure.StructureVillagePieces$Village
+[23:58:08] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:MixinStructureVillagePiecesVillage from mod modernbetaforge -> net.minecraft.world.gen.structure.StructureVillagePieces$Village
+[23:58:08] [Client thread/DEBUG] [CleanMix]: Mixing accessor.AccessorVillage from mixins.modernbetaforge.json into net.minecraft.world.gen.structure.StructureVillagePieces$Village
+[23:58:08] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:accessor.AccessorVillage from mod modernbetaforge -> net.minecraft.world.gen.structure.StructureVillagePieces$Village
+[23:58:08] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mod.bespectacled.modernbetaforge.mixin.accessor.AccessorVillage
+[23:58:08] [Client thread/DEBUG] [CleanMix]: Mixing MixinStructureVillagePiecesStart from mixins.modernbetaforge.json into net.minecraft.world.gen.structure.StructureVillagePieces$Start
+[23:58:08] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:MixinStructureVillagePiecesStart from mod modernbetaforge -> net.minecraft.world.gen.structure.StructureVillagePieces$Start
+[23:58:08] [Client thread/DEBUG] [CleanMix]: Mixing MixinEnchantRandomly from ancientspellcraft.minecraft.mixins.json into net.minecraft.world.storage.loot.functions.EnchantRandomly
+[23:58:08] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.minecraft.mixins.json:MixinEnchantRandomly from mod ancientspellcraft -> net.minecraft.world.storage.loot.functions.EnchantRandomly
+[23:58:09] [Client thread/DEBUG] [CleanMix]: Mixing accessor.AccessorMapGenBase from mixins.modernbetaforge.json into net.minecraft.world.gen.MapGenBase
+[23:58:09] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:accessor.AccessorMapGenBase from mod modernbetaforge -> net.minecraft.world.gen.MapGenBase
+[23:58:09] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mod.bespectacled.modernbetaforge.mixin.accessor.AccessorMapGenBase
+[23:58:11] [Client thread/DEBUG] [CleanMix]: Mixing client.MixinGuiCreateWorld from mixins.modernbetaforge.json into net.minecraft.client.gui.GuiCreateWorld
+[23:58:11] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:client.MixinGuiCreateWorld from mod modernbetaforge -> net.minecraft.client.gui.GuiCreateWorld
+[23:58:13] [Client thread/DEBUG] [CleanMix]: Mixing ItemEnchantmentAmuletMixin from mixins.modfixes_astralsorcery.json into hellfirepvp.astralsorcery.common.item.wearable.ItemEnchantmentAmulet
+[23:58:13] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modfixes_astralsorcery.json:ItemEnchantmentAmuletMixin from mod normalasm -> hellfirepvp.astralsorcery.common.item.wearable.ItemEnchantmentAmulet
+[23:58:15] [Client thread/DEBUG] [CleanMix]: Mixing CapabilityDispatcherMixin from mixins.internal.json into net.minecraftforge.common.capabilities.CapabilityDispatcher
+[23:58:15] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.internal.json:CapabilityDispatcherMixin from mod normalasm -> net.minecraftforge.common.capabilities.CapabilityDispatcher
+[23:58:17] [Client thread/DEBUG] [CleanMix]: Mixing client.MixinWorldSummary from mixins.jeid.core.json into net.minecraft.world.storage.WorldSummary
+[23:58:17] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:client.MixinWorldSummary from mod jeid -> net.minecraft.world.storage.WorldSummary
+[23:58:17] [Client thread/DEBUG] [CleanMix]: Mixing biomesoplenty.MixinBOPCommand from mixins.jeid.modsupport.json into biomesoplenty.common.command.BOPCommand
+[23:58:17] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.modsupport.json:biomesoplenty.MixinBOPCommand from mod jeid -> biomesoplenty.common.command.BOPCommand
+[23:58:17] [Client thread/DEBUG] [CleanMix]: Mixing biomesoplenty.MixinModBiomes from mixins.jeid.modsupport.json into biomesoplenty.common.init.ModBiomes
+[23:58:17] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.modsupport.json:biomesoplenty.MixinModBiomes from mod jeid -> biomesoplenty.common.init.ModBiomes
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Mixing MixinRandomSpell from ancientspellcraft.ebwizardry.mixins.json into electroblob.wizardry.loot.RandomSpell
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$11(ZLelectroblob/wizardry/data/WizardData;Lelectroblob/wizardry/spell/Spell;)Z to mde7d944$ancientspell$lambda$pickRandomSpell$11$0 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$10(Lelectroblob/wizardry/constants/Element;Lelectroblob/wizardry/spell/Spell;)Z to mde7d944$ancientspell$lambda$pickRandomSpell$10$1 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$9(Ljava/util/Random;Ljava/util/List;Lnet/minecraft/item/ItemStack;)V to mde7d944$ancientspell$lambda$pickRandomSpell$9$2 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$8(Lnet/minecraft/item/ItemStack;)Z to mde7d944$ancientspell$lambda$pickRandomSpell$8$3 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$7(Ljava/util/List;Lelectroblob/wizardry/constants/Element;)Z to mde7d944$ancientspell$lambda$pickRandomSpell$7$4 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$null$6(Lelectroblob/wizardry/constants/Element;Lelectroblob/wizardry/spell/Spell;)Z to mde7d944$ancientspell$lambda$null$6$5 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$5(Lelectroblob/wizardry/constants/Tier;Lelectroblob/wizardry/spell/Spell;)Z to mde7d944$ancientspell$lambda$pickRandomSpell$5$6 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$4(Ljava/util/List;Lelectroblob/wizardry/constants/Tier;)Z to mde7d944$ancientspell$lambda$pickRandomSpell$4$7 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$null$3(Lelectroblob/wizardry/constants/Tier;Lelectroblob/wizardry/spell/Spell;)Z to mde7d944$ancientspell$lambda$null$3$8 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$2(Lelectroblob/wizardry/spell/Spell;)Z to mde7d944$ancientspell$lambda$pickRandomSpell$2$9 in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$1(Lelectroblob/wizardry/spell/Spell;)Z to mde7d944$ancientspell$lambda$pickRandomSpell$1$a in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$pickRandomSpell$0(Lelectroblob/wizardry/util/SpellProperties$Context;Lnet/minecraft/item/ItemStack;Lelectroblob/wizardry/spell/Spell;)Z to mde7d944$ancientspell$lambda$pickRandomSpell$0$b in ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft
+[23:58:18] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.ebwizardry.mixins.json:MixinRandomSpell from mod ancientspellcraft -> electroblob.wizardry.loot.RandomSpell
+[23:58:34] [Client thread/DEBUG] [CleanMix]: Mixing MixinLifeDrain from ancientspellcraft.ebwizardry.mixins.json into electroblob.wizardry.spell.LifeDrain
+[23:58:34] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.ebwizardry.mixins.json:MixinLifeDrain from mod ancientspellcraft -> electroblob.wizardry.spell.LifeDrain
+[23:58:34] [Client thread/DEBUG] [CleanMix]: Mixing MixinPocketFurnace from ancientspellcraft.ebwizardry.mixins.json into electroblob.wizardry.spell.PocketFurnace
+[23:58:34] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.ebwizardry.mixins.json:MixinPocketFurnace from mod ancientspellcraft -> electroblob.wizardry.spell.PocketFurnace
+[23:58:34] [Client thread/DEBUG] [CleanMix]: Mixing MixinConjureBlock from ancientspellcraft.ebwizardry.mixins.json into electroblob.wizardry.spell.ConjureBlock
+[23:58:34] [Client thread/DEBUG] [CleanMix]: Renaming @Unique field BLOCK_LIFETIMELjava/lang/String; to fde7d944$ancientspell$BLOCK_LIFETIME$0 in ancientspellcraft.ebwizardry.mixins.json:MixinConjureBlock from mod ancientspellcraft
+[23:58:34] [Client thread/INFO] [MixinBooter/Audit]: APPLY ancientspellcraft.ebwizardry.mixins.json:MixinConjureBlock from mod ancientspellcraft -> electroblob.wizardry.spell.ConjureBlock
+[23:58:38] [Client thread/DEBUG] [CleanMix]: Mixing ModelDynBucketMixin from mixins.bucket.json into net.minecraftforge.client.model.ModelDynBucket
+[23:58:38] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$bake$3(I)[Lnet/minecraft/client/renderer/block/model/BakedQuad; to mde7d944$normalasm$lambda$bake$3$0 in mixins.bucket.json:ModelDynBucketMixin from mod normalasm
+[23:58:38] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$bake$2(Lnet/minecraftforge/client/model/pipeline/UnpackedBakedQuad;)Lnet/minecraft/client/renderer/block/model/BakedQuad; to mde7d944$normalasm$lambda$bake$2$1 in mixins.bucket.json:ModelDynBucketMixin from mod normalasm
+[23:58:38] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$bake$1(I)[Lnet/minecraft/client/renderer/block/model/BakedQuad; to mde7d944$normalasm$lambda$bake$1$2 in mixins.bucket.json:ModelDynBucketMixin from mod normalasm
+[23:58:38] [Client thread/DEBUG] [CleanMix]: Renaming synthetic method lambda$bake$0(Lnet/minecraftforge/client/model/pipeline/UnpackedBakedQuad;)Lnet/minecraft/client/renderer/block/model/BakedQuad; to mde7d944$normalasm$lambda$bake$0$3 in mixins.bucket.json:ModelDynBucketMixin from mod normalasm
+[23:58:38] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.bucket.json:ModelDynBucketMixin from mod normalasm -> net.minecraftforge.client.model.ModelDynBucket
+[23:58:38] [Client thread/DEBUG] [CleanMix]: Mixing SoundRegistryMixin from mixins.registries.json into net.minecraft.client.audio.SoundRegistry
+[23:58:38] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.registries.json:SoundRegistryMixin from mod normalasm -> net.minecraft.client.audio.SoundRegistry
+[23:58:56] [Client thread/DEBUG] [CleanMix]: Mixing thaumcraft.MixinUtils from mixins.jeid.modsupport.json into thaumcraft.common.lib.utils.Utils
+[23:58:56] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.modsupport.json:thaumcraft.MixinUtils from mod jeid -> thaumcraft.common.lib.utils.Utils
+[23:58:56] [Client thread/DEBUG] [CleanMix]: Mixing MixinEnchantmentHelper from mixins.jeid.core.json into net.minecraft.enchantment.EnchantmentHelper
+[23:58:56] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:MixinEnchantmentHelper from mod jeid -> net.minecraft.enchantment.EnchantmentHelper
+[23:59:01] [Client thread/DEBUG] [CleanMix]: Mixing PlayerAmuletHandlerMixin from mixins.modfixes_astralsorcery.json into hellfirepvp.astralsorcery.common.enchantment.amulet.PlayerAmuletHandler
+[23:59:01] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modfixes_astralsorcery.json:PlayerAmuletHandlerMixin from mod normalasm -> hellfirepvp.astralsorcery.common.enchantment.amulet.PlayerAmuletHandler
+[23:59:03] [Client thread/DEBUG] [CleanMix]: Mixing MixinMapGenStronghold from mixins.modernbetaforge.json into net.minecraft.world.gen.structure.MapGenStronghold
+[23:59:03] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modernbetaforge.json:MixinMapGenStronghold from mod modernbetaforge -> net.minecraft.world.gen.structure.MapGenStronghold
+[23:59:12] [Client thread/DEBUG] [CleanMix]: Mixing IngredientFilterInvoker from mixins.searchtree_mod.json into mezz.jei.ingredients.IngredientFilter
+[23:59:12] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.searchtree_mod.json:IngredientFilterInvoker from mod normalasm -> mezz.jei.ingredients.IngredientFilter
+[23:59:12] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mirror.normalasm.client.searchtree.mixins.mod.IngredientFilterInvoker
+[23:59:12] [Client thread/DEBUG] [CleanMix]: Mixing EnchantmentUpgradeHelperInvoker from mixins.modfixes_astralsorcery.json into hellfirepvp.astralsorcery.common.enchantment.amulet.EnchantmentUpgradeHelper
+[23:59:12] [Client thread/DEBUG] [CleanMix]: Renaming @Invoker method normalasm$removeAmuletOwner(Lnet/minecraft/item/ItemStack;)V to removeAmuletOwner$normalasm_$md$e7d944$0 in mixins.modfixes_astralsorcery.json:EnchantmentUpgradeHelperInvoker from mod normalasm
+[23:59:12] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.modfixes_astralsorcery.json:EnchantmentUpgradeHelperInvoker from mod normalasm -> hellfirepvp.astralsorcery.common.enchantment.amulet.EnchantmentUpgradeHelper
+[23:59:12] [Client thread/DEBUG] [CleanMix]: Mixing EnchantmentUpgradeHelperMixin from mixins.capability_astralsorcery.json into hellfirepvp.astralsorcery.common.enchantment.amulet.EnchantmentUpgradeHelper
+[23:59:12] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.capability_astralsorcery.json:EnchantmentUpgradeHelperMixin from mod normalasm -> hellfirepvp.astralsorcery.common.enchantment.amulet.EnchantmentUpgradeHelper
+[23:59:12] [Client thread/INFO] [MixinBooter/Audit]: POSTPROCESS mirror.normalasm.common.modfixes.astralsorcery.mixins.EnchantmentUpgradeHelperInvoker
+[23:59:17] [Client thread/DEBUG] [CleanMix]: Mixing MixinChunkPrimer from mixins.jeid.core.json into net.minecraft.world.chunk.ChunkPrimer
+[23:59:17] [Client thread/INFO] [MixinBooter/Audit]: APPLY mixins.jeid.core.json:MixinChunkPrimer from mod jeid -> net.minecraft.world.chunk.ChunkPrimer
